@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f0ff;
+    color: #25213b;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #6546c7;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    background: #6546c7;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #5034a5;
+}
+
+.progress {
+    margin-bottom: 30px;
+}
+
+.progress h2, .tasks h2 {
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    background: #e8e2f8;
+    height: 12px;
+    border-radius: 10px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+#progressFill {
+    background: #6546c7;
+    width: 0%;
+    height: 100%;
+    transition: width 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #f7f5fc;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+li.completed .task-name {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.task-subject {
+    display: block;
+    color: #777;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.task-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.task-actions button {
+    padding: 7px 10px;
+    font-size: 12px;
+}
+
+.delete-btn {
+    background: #e05252;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+}
